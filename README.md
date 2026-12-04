@@ -224,6 +224,7 @@ In December 2019 we launched an interdisciplinary interest group regarding the p
 - Elsevier Measurement
 - Springer Autonomous Intelligent Systems
 - Springer Nonlinear Dynamics
+- Springer Discover Discover Mechanical Engineering (guest editor for collection Reliability-Informed Design and Decision-Making under Uncertainty in Mechanical Systems)
 - International Conference on Control, Mechatronics and Automation (editions 2024, 2025, 2026), [ICCMA](https://www.iccma.org/committee.html)
 - BMVC 2025, The 36th British Machine Vision Conference
 - I also review for VLAIO (afdeling Innovatiesteun van het Agentschap Innoveren & Ondernemen) as an expert on AI and AR/VR.
