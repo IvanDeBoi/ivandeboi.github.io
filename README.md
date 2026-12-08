@@ -235,19 +235,25 @@ In December 2019 we launched an interdisciplinary interest group regarding the p
 
 ### A1 Journal
 
-Accepted but not yet published - Beyond Euclidean: A Conceptual Review of Distance Metrics and Dissimilarity Measures in Contemporary Machine Learning, Ivan De Boi, Simon Lejoly, Rudi Penne, Athens journal of sciences, [https://www.athensjournals.gr/ajs/forthcoming ](https://www.athensjournals.gr/ajs/forthcoming )
+Beyond Euclidean: A Conceptual Review of Distance Metrics and Dissimilarity Measures in Contemporary Machine Learning,
+Ivan De Boi, Simon Lejoly, Rudi Penne,
+Athens Journal of Sciences 13, no. 4: 323–360, 2026.
+[https://doi.org/10.30958/ajs.13-4-4](https://doi.org/10.30958/ajs.13-4-4)
 
-Implicit multi-camera system calibration using Gaussian processes,
-Ivan De Boi, Bart Ribbens, Veronika Golanova, Ursula Kapov, Simon Verspeek, Machine Vision and Applications 37, 160, 2026,
+Implicit Multi-Camera System Calibration Using Gaussian Processes,
+Ivan De Boi, Bart Ribbens, Veronika Golanova, Ursula Kapov, Simon Verspeek,
+Machine Vision and Applications 37: 160, 2026.
 [https://doi.org/10.1007/s00138-026-01920-y](https://doi.org/10.1007/s00138-026-01920-y)
 
 Probabilistic Camera Distortion Correction Using Deep Gaussian Processes,
-Ivan De Boi, Rhys G. Evans, Stuti Pathak, Thomas De Kerf, Marnix Van Soom, Sam Van der Jeught, Helder Araújo, and Rudi Penne. 2026. Journal of Imaging 12, no. 7: 296.
+Ivan De Boi, Rhys G. Evans, Stuti Pathak, Thomas De Kerf, Marnix Van Soom, Sam Van der Jeught, Helder Araújo, Rudi Penne,
+Journal of Imaging 12, no. 7: 296, 2026.
 [https://doi.org/10.3390/jimaging12070296](https://doi.org/10.3390/jimaging12070296)
 
 A Unified Complex-Fresnel Model for Physically Based Long-Wave Infrared Imaging and Simulation,
-ter Heerdt, Peter, William Keustermans, Ivan De Boi, and Steve Vanlanduit. 2026. 
-Journal of Imaging 12, no. 1: 33. [https://doi.org/10.1016/j.nimb.2025.165859](https://doi.org/10.3390/jimaging12010033)
+Peter ter Heerdt, William Keustermans, Ivan De Boi, Steve Vanlanduit,
+Journal of Imaging 12, no. 1: 33, 2026.
+[https://doi.org/10.3390/jimaging12010033](https://doi.org/10.3390/jimaging12010033)
 
 ## 2025
 
