@@ -165,6 +165,7 @@ Publication number: WO2022/122834
 
 
 ## Invited Talks
+- UPCOMING 27/01/27, How to do more with uncertainty in AI, Applied Computer Science Conference Days, Karel de Grote University College, >100 attendees
 - 21/10/26, Deep Gaussian processes, Bayesian Optimization Workshop at BNAIC (NL)
 - 27/3/26, Gaussian Processes, Eindhoven University of Technology (NL), 16 attendees
 - 18/12/25, Introduction to Gaussian Processes, University of Namur, 30 attendees
@@ -230,6 +231,15 @@ In December 2019 we launched an interdisciplinary interest group regarding the p
 - I also review for VLAIO (afdeling Innovatiesteun van het Agentschap Innoveren & Ondernemen) as an expert on AI and AR/VR.
 
 # Publications
+
+## 2027
+
+### A1 Journal
+
+Isotope Separator On-Line System Tuning: Bayesian Optimization Applied to the Ion Source Case,
+Santiago Ramos Garces, Line Le, Mia Au, Alexander Schmidt, João Pedro Ramos, Marc Dierckx, Dinko Atanasov, Ivan De Boi, Sebastian Rothe, Lucia Popescu, Stijn Derammelaere,
+Nuclear Instruments and Methods in Physics Research Section B: Beam Interactions with Materials and Atoms 583: 166414, 2027.
+[https://doi.org/10.1016/j.nimb.2026.166414](https://doi.org/10.1016/j.nimb.2026.166414)
 
 ## 2026
 
