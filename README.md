@@ -180,7 +180,7 @@ Publication number: WO2022/122834
 - 16/11/17, Jumpstart into Hololens development with Unity, Applied Computer Science Conference Days, Karel de Grote University College, 100 attendees
 
 ## Conference Talks
-- 30/6/26, Beyond Euclidean: A Conceptual Review of Distance Metrics and Dissimilarity Measures in Contemporary Machine Learning, 20th Annual International Conference on Mathematics: Teaching, Theory & Applications, Athens (Greece)
+- 30/6/26, Beyond Euclidean: A Conceptual iew of Distance Metrics and Dissimilarity Measures in Contemporary Machine Learning, 20th Annual International Conference on Mathematics: Teaching, Theory & Applications, Athens (Greece)
 - 15/07/25, The creation of ruled surfaces in a hall of mirrors, Bridges 2025 : Mathematics and the Arts, 40 attendees
 - 27/11/23, How to turn your camera into a perfect pinhole model, 26th Iberoamerican Congress on Pattern Recognition at Coimbra (Portugal), 80 attendees
 - 5/10/23, How to get more out of endoscopic images, Cancer Research Day, University of Antwerp, 100 attendees
@@ -221,14 +221,14 @@ In December 2019 we launched an interdisciplinary interest group regarding the p
 - In 2019, I received the audience best project award (publieksprijs) "Prijs Frank Swaelen", at the Karel de Grote Hogeschool congress for my Innovation Project "ImmersiMed - training hospital procedures in VR". 
 
 ## Reviewing Activities
-- IEEE Transactions on Instrumentation and Measurement
-- Elsevier Measurement
-- Springer Autonomous Intelligent Systems
-- Springer Nonlinear Dynamics
-- Springer Discover Discover Mechanical Engineering (guest editor for collection Reliability-Informed Design and Decision-Making under Uncertainty in Mechanical Systems)
-- International Conference on Control, Mechatronics and Automation (editions 2024, 2025, 2026), [ICCMA](https://www.iccma.org/committee.html)
-- BMVC 2025, The 36th British Machine Vision Conference
-- I also review for VLAIO (afdeling Innovatiesteun van het Agentschap Innoveren & Ondernemen) as an expert on AI and AR/VR.
+- [IEEE Transactions on Instrumentation and Measurement](https://ieee-ims.org/publication/ieee-tim)
+- [Elsevier Measurement](https://shop.elsevier.com/journals/measurement/0263-2241)
+- [Springer Autonomous Intelligent Systems](https://link.springer.com/journal/43684)
+- [Springer Nonlinear Dynamics](https://link.springer.com/journal/11071)
+- [Springer Discover Mechanical Engineering](https://link.springer.com/journal/44245) (guest editor for the topical collection [Reliability-Informed Design and Decision-Making under Uncertainty in Mechanical Systems](https://link.springer.com/collections/biijcefhgc))
+- [International Conference on Control, Mechatronics and Automation (ICCMA)](https://www.iccma.org/committee.html) (editions 2024, 2025, 2026)
+- [BMVC 2025, The 36th British Machine Vision Conference](https://bmvc2025.bmva.org/)
+- I also review for [VLAIO](https://www.vlaio.be/nl/over-ons/externe-deskundigen-bij-vlaio) (afdeling Innovatiesteun van het Agentschap Innoveren & Ondernemen) as an expert on AI and AR/VR.
 
 # Publications
 
